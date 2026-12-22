@@ -1,0 +1,18 @@
+# Only the site's own files belong here. The history goes public with the site.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!.github/
+!.github/workflows/
+!.github/workflows/deploy.yml
+!site/
+!site/*.html
+!site/assets/
+!site/assets/*.jpg
+!site/assets/*.mp4
+!site/assets/icon.svg
+!site/assets/style.css
+!site/assets/site.js
+!site/assets/fonts/
+!site/assets/fonts/**

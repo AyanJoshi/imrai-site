@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platform | IMRAI</title>
+<meta name="description" content="What IMRAI does today, what is in development and what is planned.">
+<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F3F2EE">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+ <a class="name" href="index.html">IMRAI</a>
+ <nav aria-label="Main"><ul><li><a href="platform.html" aria-current="page">Platform</a></li><li><a href="demos.html">Demos</a></li><li><a href="research.html">Research</a></li><li><a href="about.html">About</a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="wrap head">
+ <h1>The platform</h1>
+ <p class="lede">The robot is real. The world around it is virtual, and can be changed in minutes. One room can stand in for many places.</p>
+</div>
+<section class="band tone"><div class="wrap">
+ <h2>How it&rsquo;s meant to be used</h2>
+ <p class="intro">The full cycle we&rsquo;re building towards. The middle of it works today.</p>
+ <ol class="loop"><li><h3>Make a world</h3><p>Lay out a place the robot should be able to handle.</p><span class="st dev">In development</span></li><li><h3>Drive a real robot through it</h3><p>The robot moves for real. Only its view is virtual.</p><span class="st today">Working today</span></li><li><h3>Record the run</h3><p>Where it went, what it saw and what it hit.</p><span class="st today">Working today</span></li><li><h3>Train and compare</h3><p>Improve the model on those runs, then test versions on the same course.</p><span class="st dev">In development</span></li><li><h3>Change one thing, run it again</h3><p>A different floor, light or layout shows what the robot depends on.</p><span class="st plan">Planned</span></li></ol>
+</div></section>
+<section class="band"><div class="wrap">
+ <h2>Capabilities</h2>
+ <dl class="key">
+  <div><dt><span class="st today">Working today</span></dt><dd>Used in our lab now, with our own small car.</dd></div>
+  <div><dt><span class="st dev">In development</span></dt><dd>Being built. Not ready to rely on.</dd></div>
+  <div><dt><span class="st plan">Planned</span></dt><dd>We intend to build it. It isn&rsquo;t part of the platform yet.</dd></div>
+ </dl>
+<ul class="now">
+<li id="real-robot"><figure class="r43"><img src="assets/maze-car.jpg" width="595" height="446" loading="lazy" alt="A small four-wheeled car between low virtual walls, seen from outside."><figcaption>Seen from outside, with the virtual world drawn in. The car is real. The walls and the ground are not.</figcaption></figure><h3>Real robot, virtual world</h3><p>The robot&rsquo;s own motors, wheels and computer are used. Only what it sees is virtual.</p><span class="st today">Working today</span></li>
+<li id="safe-failure"><figure class="r43"><img src="assets/warehouse-rack-close.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view with a rack upright and a large cardboard box filling the frame."><figcaption>The robot&rsquo;s view, right up against a virtual rack.</figcaption></figure><h3>Safe failure</h3><p>Collisions with virtual objects are detected and logged. Nothing breaks.</p><span class="st today">Working today</span></li>
+<li id="self-recording"><figure class="r43"><img src="assets/warehouse-goal.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack of boxes."><figcaption>The robot&rsquo;s view of the goal, a green pad. Reaching it is recorded automatically.</figcaption></figure><h3>Self-recording runs</h3><p>Position and heading are saved with every frame. Collisions and arrival at the goal are marked as they happen.</p><span class="st today">Working today</span></li>
+</ul>
+<ul class="plain">
+<li id="environments"><h3>Rapid environments</h3><p>Build new layouts from a library of parts, then generate variations automatically, so a robot can be tested on many worlds and any one of them can be repeated exactly.</p><span class="st dev">In development</span></li>
+<li id="policies"><h3>Training and comparing policies</h3><p>Fine-tune navigation models on data recorded in IMRAI, then compare versions on the same course.</p><span class="st dev">In development</span></li>
+<li id="annotation"><h3>Data annotation</h3><p>The virtual objects are known, so boxes and outlines for every frame could be produced without labelling by hand.</p><span class="st plan">Planned</span></li>
+<li id="sensors"><h3>More sensors</h3><p>A virtual laser scanner alongside the camera.</p><span class="st plan">Planned</span></li>
+<li id="moving"><h3>Moving people and machines</h3><p>Workers walking and forklifts crossing, in the robot&rsquo;s path.</p><span class="st plan">Planned</span></li>
+<li id="conditions"><h3>Changing conditions</h3><p>Floors, lighting and wireless coverage varied on purpose, to find what a robot can&rsquo;t handle.</p><span class="st plan">Planned</span></li>
+</ul>
+ <a class="more" href="demos.html">See it in the demos</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
+ <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
+ <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | IMRAI</title>
+<meta name="description" content="Why test real robots in virtual worlds: the evidence, and the question we are working on.">
+<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F3F2EE">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+ <a class="name" href="index.html">IMRAI</a>
+ <nav aria-label="Main"><ul><li><a href="platform.html">Platform</a></li><li><a href="demos.html">Demos</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="about.html">About</a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="wrap head">
+ <h1>Why test real robots in virtual worlds?</h1>
+ <p class="lede">Real-world testing shows what a robot will do, but it is slow and risky. Simulation is fast and safe, but it doesn&rsquo;t always predict reality. IMRAI sits between the two.</p>
+</div>
+<div class="wrap" style="padding-bottom:var(--space)">
+ <section class="study"><h2>Simulation doesn&rsquo;t always predict reality</h2><div>
+  <p>One study ran nine navigation models both in simulation and on a real robot, then asked how well one predicted the other.</p>
+  <dl class="nums"><div><dt>0.18</dt><dd>correlation in success rate, with the simulator set up as in a 2019 challenge</dd></div><div><dt>0.844</dt><dd>after the simulator had been tuned</dd></div></dl>
+  <p>So simulation can predict reality, but it has to be checked against the real thing first.</p>
+  <p class="src"><a href="https://arxiv.org/abs/1912.06321">Kadian et al., Sim2Real Predictivity</a>, IEEE Robotics and Automation Letters, 2020</p>
+ </div></section>
+ <section class="study"><h2>Good models still collide in the real world</h2><div>
+  <p>In March 2026, researchers reported testing five state-of-the-art navigation models on two real robots, in five real environments. Even the more sophisticated models collided often.</p>
+  <p class="src"><a href="https://arxiv.org/abs/2603.25937">Guerrier et al., Can Vision Foundation Models Navigate?</a>, preprint, not yet peer reviewed</p>
+ </div></section>
+ <section class="study"><h2>Same commands, different path</h2><div>
+  <p>In our own test, we sent identical commands to a real car carrying different loads. Its path shifted by 28 to 68 cm between loads. A standard simulator, which doesn&rsquo;t model weight distribution, showed no change.</p>
+  <p>These were single runs per setup, and the distances are root-mean-square values. They show that the effect is there, not how large it would be on another robot.</p>
+  <p class="src">Presented at IEEE ISMAR 2026</p>
+ </div></section>
+</div>
+<section class="band tone"><div class="wrap side">
+ <h2>The question we&rsquo;re working on</h2>
+ <div><p class="lede" style="margin-top:0">How does training a robot in IMRAI compare with training it in simulation, once both are tested in the real world?</p>
+ <p>We don&rsquo;t know yet. That is why we&rsquo;re testing it.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
+ <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
+ <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
