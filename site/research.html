@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research | IMRAI</title>
-<meta name="description" content="Why test real robots in virtual worlds: the evidence, and the question we are working on.">
-<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<meta name="description" content="Why test real robots in virtual worlds: the evidence, the paper and the question we are working on.">
+<!-- Keeps search engines away. Remove from every page at launch. -->
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F3F2EE">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,38 +20,63 @@
  <nav aria-label="Main"><ul><li><a href="platform.html">Platform</a></li><li><a href="demos.html">Demos</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="about.html">About</a></li></ul></nav>
 </div></header>
 <main id="main">
-<div class="wrap head">
- <h1>Why test real robots in virtual worlds?</h1>
- <p class="lede">Real-world testing shows what a robot will do, but it is slow and risky. Simulation is fast and safe, but it doesn&rsquo;t always predict reality. IMRAI sits between the two.</p>
+<div class="wrap head side">
+ <div><h1>Why test real robots in virtual worlds?</h1>
+  <p class="lede">Real-world testing shows what a robot will do, but it is slow and risky. Simulation is fast and safe, but it has to be checked against the real thing before it can be trusted.</p>
+  <p>IMRAI sits between the two: a real robot, in a virtual world.</p></div>
+ <div class="chart grow"><h2>Does simulation predict reality?</h2>
+ <dl class="bars"><div><dt>Simulator set up as in a 2019 challenge</dt><dd><span class="t"><i style="--v:.18;--c:#2456F5"></i></span><span>0.18</span></dd></div>
+ <div><dt>The same simulator after tuning</dt><dd><span class="t"><i style="--v:.844;--c:#2456F5"></i></span><span>0.844</span></dd></div></dl>
+ <div class="scale"><div><span>0, no link</span><span>1, perfect</span></div></div>
+ <p class="src">How well success in simulation predicted success on a real robot, across nine navigation models (correlation). <a href="https://arxiv.org/abs/1912.06321">Kadian et al., Sim2Real Predictivity</a>, IEEE Robotics and Automation Letters, 2020.</p></div>
 </div>
-<div class="wrap" style="padding-bottom:var(--space)">
- <section class="study"><h2>Simulation doesn&rsquo;t always predict reality</h2><div>
-  <p>One study ran nine navigation models both in simulation and on a real robot, then asked how well one predicted the other.</p>
-  <dl class="nums"><div><dt>0.18</dt><dd>correlation in success rate, with the simulator set up as in a 2019 challenge</dd></div><div><dt>0.844</dt><dd>after the simulator had been tuned</dd></div></dl>
-  <p>So simulation can predict reality, but it has to be checked against the real thing first.</p>
-  <p class="src"><a href="https://arxiv.org/abs/1912.06321">Kadian et al., Sim2Real Predictivity</a>, IEEE Robotics and Automation Letters, 2020</p>
- </div></section>
- <section class="study"><h2>Good models still collide in the real world</h2><div>
-  <p>In March 2026, researchers reported testing five state-of-the-art navigation models on two real robots, in five real environments. Even the more sophisticated models collided often.</p>
-  <p class="src"><a href="https://arxiv.org/abs/2603.25937">Guerrier et al., Can Vision Foundation Models Navigate?</a>, preprint, not yet peer reviewed</p>
- </div></section>
- <section class="study"><h2>Same commands, different path</h2><div>
-  <p>In our own test, we sent identical commands to a real car carrying different loads. Its path shifted by 28 to 68 cm between loads. A standard simulator, which doesn&rsquo;t model weight distribution, showed no change.</p>
-  <p>These were single runs per setup, and the distances are root-mean-square values. They show that the effect is there, not how large it would be on another robot.</p>
-  <p class="src">Presented at IEEE ISMAR 2026</p>
- </div></section>
-</div>
-<section class="band tone"><div class="wrap side">
+<section class="band tone"><div class="wrap side flip ease">
+ <div><h2>Same commands, different path</h2>
+  <p>We sent identical commands to a real car carrying different loads. Its path shifted by 28 to 68 cm between loads.</p>
+  <p>A standard simulator, which doesn&rsquo;t model how weight is spread, showed no change.</p>
+  <p>These were single runs. They show that the effect is there, not how large it would be on another robot.</p></div>
+ <div class="chart grow"><h3>How far apart the two paths were</h3>
+ <div class="legend"><span><i style="--c:#B45309"></i>Low speed</span><span><i style="--c:#FF8A1F"></i>High speed</span></div>
+ <dl class="bars thin"><div><dt>No load and centered load<span class="loads"><svg viewBox="-36 -24 72 48" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/></g></svg><svg viewBox="-36 -24 72 48" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/><rect x="-22" y="-8" width="24" height="16" rx="2" fill="#0F172A"/></g></svg></span></dt><dd><span class="sr">Low speed: </span><span class="t"><i style="--v:0.5463;--c:#B45309"></i></span><span>43.7</span></dd><dd><span class="sr">High speed: </span><span class="t"><i style="--v:0.8538;--c:#FF8A1F"></i></span><span>68.3</span></dd></div><div><dt>No load and offset load<span class="loads"><svg viewBox="-36 -24 72 48" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/></g></svg><svg viewBox="-36 -24 72 48" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/><rect x="-22" y="0" width="24" height="16" rx="2" fill="#0F172A"/></g></svg></span></dt><dd><span class="sr">Low speed: </span><span class="t"><i style="--v:0.3513;--c:#B45309"></i></span><span>28.1</span></dd><dd><span class="sr">High speed: </span><span class="t"><i style="--v:0.8225;--c:#FF8A1F"></i></span><span>65.8</span></dd></div><div><dt>Centered load and offset load<span class="loads"><svg viewBox="-36 -24 72 48" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/><rect x="-22" y="-8" width="24" height="16" rx="2" fill="#0F172A"/></g></svg><svg viewBox="-36 -24 72 48" aria-hidden="true"><g transform="translate(0 0) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/><rect x="-22" y="0" width="24" height="16" rx="2" fill="#0F172A"/></g></svg></span></dt><dd><span class="sr">Low speed: </span><span class="t"><i style="--v:0.4800;--c:#B45309"></i></span><span>38.4</span></dd><dd><span class="sr">High speed: </span><span class="t"><i style="--v:0.8213;--c:#FF8A1F"></i></span><span>65.7</span></dd></div></dl>
+ <div class="scale"><div class="at"><span>0</span><span>20</span><span>40</span><span>60</span><span>80 cm</span></div></div>
+ <p class="src">Root-mean-square distance between the two paths, in cm. Single runs. From the ISMAR 2026 paper below.</p></div>
+</div></section>
+<section class="band"><div class="wrap ease">
+ <h2>The paper</h2>
+ <div class="paper"><b>IMRSIVE: Inverse Mixed Reality for Autonomous Systems Interacting with Virtual Environments</b><p>Ayan Joshi, Liam Seymour, Sabur Baidya</p><p>IEEE ISMAR 2026</p></div>
+ <div class="flow">
+  <div class="col">
+   <div class="box real"><b>Ceiling cameras</b><p>OptiTrack. They follow the reflective balls on the car.</p></div>
+   <div class="box real"><b>The car</b><p>F1TENTH, one tenth of full size, with a Magic Leap 2 headset on the front.</p></div>
+   <div class="box real"><b>Outside camera</b><p>RealSense. It films the room.</p></div>
+  </div>
+  <div class="arrow ease"><svg viewBox="0 0 64 24" aria-hidden="true"><path d="M3 12h56M49 3l10 9-10 9"/></svg><span>Where the car is, and what the room looks like</span></div>
+  <div class="col"><div class="box"><b>The virtual world</b><p>Built in Unity and scaled to fit the room. It notices when the car touches something virtual.</p></div></div>
+  <div class="arrow ease"><svg viewBox="0 0 64 24" aria-hidden="true"><path d="M3 12h56M49 3l10 9-10 9"/></svg><span>Two views of the same moment</span></div>
+  <div class="col">
+   <div class="box"><b>RFPV</b><p>Robot First-Person View, shown by the headset on the car.</p></div>
+   <div class="box"><b>ETPV</b><p>External Third-Person View: the outside picture, with the virtual world drawn around the car.</p></div>
+  </div>
+ </div>
+ <p class="intro row" style="gap:4px 24px"><span>The system in the paper, redrawn.</span><span class="is real">Real</span><span class="is virtual">Virtual</span></p>
+</div></section>
+<section class="band night"><div class="wrap ease">
  <h2>The question we&rsquo;re working on</h2>
- <div><p class="lede" style="margin-top:0">How does training a robot in IMRAI compare with training it in simulation, once both are tested in the real world?</p>
- <p>We don&rsquo;t know yet. That is why we&rsquo;re testing it.</p></div>
+ <p class="lede" style="margin-top:16px">How does training a robot in IMRAI compare with training it in simulation, once both are tested in the real world?</p>
+ <div class="ask">
+  <div class="two-in"><div class="box real" style="border-color:#7DA2FF;border-left-color:#FF8A1F"><b>Trained in IMRAI</b><p>Real robot, virtual world</p></div><div class="box"><b>Trained in simulation</b><p>Virtual robot, virtual world</p></div></div>
+  <div class="arrow ease"><svg viewBox="0 0 64 24" aria-hidden="true"><path d="M3 12h56M49 3l10 9-10 9"/></svg></div>
+  <div class="box real"><b>Both tested in the real world</b><p>Real robot, real place</p></div>
+  <div class="arrow ease"><svg viewBox="0 0 64 24" aria-hidden="true"><path d="M3 12h56M49 3l10 9-10 9"/></svg></div>
+  <div class="q" role="img" aria-label="Unknown">?</div>
+ </div>
+ <p class="intro">We don&rsquo;t know yet. That is why we&rsquo;re testing it.</p>
 </div></section>
 </main>
-<footer><div class="wrap">
+<footer class="night"><div class="wrap">
  <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
- <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
- <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+ <ul><li>Patent pending</li><li><a href="credits.html">Credits</a></li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

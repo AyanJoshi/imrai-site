@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | IMRAI</title>
-<meta name="description" content="What IMRAI stands for and where the work stands today.">
-<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<meta name="description" content="What IMRAI stands for, the room and the car, and where the work stands today.">
+<!-- Keeps search engines away. Remove from every page at launch. -->
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F3F2EE">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,30 +20,38 @@
  <nav aria-label="Main"><ul><li><a href="platform.html">Platform</a></li><li><a href="demos.html">Demos</a></li><li><a href="research.html">Research</a></li><li><a href="about.html" aria-current="page">About</a></li></ul></nav>
 </div></header>
 <main id="main">
-<div class="wrap head">
- <h1>About IMRAI</h1>
- <p class="lede">IMRAI stands for Inverse Mixed Reality for Autonomous Interaction. Mixed reality usually adds virtual things to what a person sees. Here, the one looking is a robot.</p>
+<div class="wrap head side">
+ <div><h1>About IMRAI</h1>
+  <p class="lede">IMRAI stands for Inverse Mixed Reality for Autonomous Interaction. Mixed reality usually adds virtual things to what a person sees. Here, the one looking is a robot.</p></div>
+ <figure><div class="pinned"><div class="pic"><img src="assets/maze-room.jpg" width="1350" height="1076" alt="The lab from above: a ceiling frame with tracking cameras, a small real car on the floor, and long low virtual walls drawn around it."></div>
+  <span class="pin" style="left:37%;top:17%">Tracking cameras</span><span class="pin virtual" style="left:4%;top:62%">Virtual walls</span><span class="pin" style="right:3%;top:70%">The car</span><span class="pin" style="left:27%;bottom:4%">Arena, 9.71 x 7.16 m</span></div>
+  <figcaption>The motion capture room, seen through the outside camera with a virtual maze drawn in.</figcaption></figure>
 </div>
-<section class="band" style="padding-top:0"><div class="wrap side">
+<section class="band tone"><div class="wrap side ease">
+ <div><h2>The car</h2>
+  <ol class="parts"><li>Magic Leap 2 headset. It faces forward and shows the world from the robot&rsquo;s place.</li><li>Gray reflective balls. The ceiling cameras follow them.</li><li>Its own motors and wheels.</li><li>Its own computer.</li></ol>
+  <p class="intro">An F1TENTH car, one tenth of full size. This is a simplified drawing. Photos are coming.</p></div>
+ <div><canvas data-car="turn" width="960" height="640" style="width:100%;aspect-ratio:3/2;border-radius:4px" role="img" aria-label="Simplified drawing of the car with its four parts numbered."></canvas>
+  <label class="turn">Turn the car <input id="turn" type="range" min="-180" max="180" value="-35" step="5"></label></div>
+</div></section>
+<section class="band"><div class="wrap side ease" style="align-items:start">
  <h2>Where things stand</h2>
- <ul class="stand" style="margin-top:0">
+ <ul class="stand">
   <li>So far the robot is our own small car. A person steers it, or it follows a fixed set of commands. It doesn&rsquo;t drive itself.</li>
-  <li>Two worlds have been driven: a warehouse and a maze.</li>
+  <li>Two worlds have been driven: a <a href="demos.html#warehouse">warehouse</a> and a <a href="demos.html#maze">maze</a>.</li>
   <li>The research behind it was presented at IEEE ISMAR 2026.</li>
   <li>We don&rsquo;t know yet how well results from IMRAI carry over to the real world. That is <a href="research.html">the question we&rsquo;re working on</a>.</li>
  </ul>
 </div></section>
-
-<section class="band" id="contact" data-contact hidden><div class="wrap side">
+<section class="band tone" id="contact" data-contact hidden><div class="wrap side">
  <h2>Get in touch</h2>
  <p class="lede" style="margin-top:0">Write to <a data-mail="show" href="about.html">us</a>.</p>
 </div></section>
 </main>
-<footer><div class="wrap">
+<footer class="night"><div class="wrap">
  <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
- <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
- <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+ <ul><li>Patent pending</li><li><a href="credits.html">Credits</a></li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/scene.js" defer></script><script src="assets/site.js" defer></script>
 </body>
 </html>

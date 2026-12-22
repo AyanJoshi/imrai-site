@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Demos | IMRAI</title>
 <meta name="description" content="A virtual warehouse and a virtual maze, each driven by a real robot, and the worlds that come next.">
-<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<!-- Keeps search engines away. Remove from every page at launch. -->
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F3F2EE">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,42 +20,48 @@
  <nav aria-label="Main"><ul><li><a href="platform.html">Platform</a></li><li><a href="demos.html" aria-current="page">Demos</a></li><li><a href="research.html">Research</a></li><li><a href="about.html">About</a></li></ul></nav>
 </div></header>
 <main id="main">
-<div class="wrap head">
+<div class="wrap head" style="padding-bottom:var(--space)">
  <h1>Demos</h1>
- <p class="lede">Each demo is a different world in the same room, with a real robot in it. This list will grow.</p>
+ <p class="lede" style="max-width:none">Each demo is a different world in the same room, with a real robot in it.</p>
+ <div class="doors">
+  <div><div class="loop"><img src="assets/warehouse-box.jpg" width="628" height="471" class="on" alt="The robot&rsquo;s view, close to the floor: a cardboard box ahead, tall racks of boxes behind it and a green goal in the distance."><img src="assets/warehouse-goal.jpg" width="640" height="480" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack of boxes."><img src="assets/warehouse-wide.jpg" width="624" height="468" alt="The robot&rsquo;s view past the end of a rack towards two more racks and a long dark wall."><span class="sign">The robot&rsquo;s view</span><button type="button" class="pause">Pause</button></div><a href="#warehouse"><h2>Virtual warehouse</h2></a></div>
+  <div><figure><div class="pic"><img src="assets/maze-room.jpg" width="1350" height="1076" alt="The lab from above: a ceiling frame with tracking cameras, a small real car on the floor, and long low virtual walls drawn around it."></div><span class="sign">Seen from outside</span></figure><a href="#maze"><h2>Virtual maze</h2></a></div>
+ </div>
 </div>
-<section class="band" id="warehouse" style="padding-top:0"><div class="wrap">
+<section class="band tone" id="warehouse"><div class="wrap ease">
  <div class="title"><h2>Virtual warehouse</h2><span class="st today">Working today</span></div>
  <div class="facts">
   <div><h3>What happens</h3><p>A real car makes its way past racks and boxes to a green goal, with a person steering.</p></div>
   <div><h3>What it shows</h3><p>A whole environment can exist only in the robot&rsquo;s view, with collisions and arrival at the goal recorded as they happen.</p></div>
  </div>
- <div class="pics p3">
-  <figure class="r43"><img src="assets/warehouse-box-close.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a cardboard box straight ahead on the floor, racks behind it."><figcaption>A box in the way.</figcaption></figure>
-  <figure class="r43"><img src="assets/warehouse-wide.jpg" width="624" height="468" loading="lazy" alt="The robot&rsquo;s view past the end of a rack towards two more racks."><figcaption>Out of one aisle, towards the next.</figcaption></figure>
-  <figure class="r43"><img src="assets/warehouse-goal.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack."><figcaption>The goal.</figcaption></figure>
+ <div class="replayer">
+  <figure><div class="loop"><img src="assets/warehouse-wide.jpg" width="624" height="468" loading="lazy" class="on" alt="The robot&rsquo;s view past the end of a rack towards two more racks and a long dark wall."><img src="assets/warehouse-aisle.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view between two racks towards a dark corrugated wall."><img src="assets/warehouse-box-close.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a cardboard box straight ahead on the floor, racks behind it."><img src="assets/warehouse-goal.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack of boxes."><span class="sign">The robot&rsquo;s view (RFPV)</span><button type="button" class="pause">Pause</button></div></figure>
+  <figure class="m"><svg class="map" viewBox="-3.58 -4.855 7.16 9.71" role="img" aria-label="The virtual warehouse from above: four racks, five boxes and a green goal in the arena."><line class="g" x1="-3" x2="-3" y1="-4.855" y2="4.855"/><line class="g" x1="-2" x2="-2" y1="-4.855" y2="4.855"/><line class="g" x1="-1" x2="-1" y1="-4.855" y2="4.855"/><line class="g" x1="0" x2="0" y1="-4.855" y2="4.855"/><line class="g" x1="1" x2="1" y1="-4.855" y2="4.855"/><line class="g" x1="2" x2="2" y1="-4.855" y2="4.855"/><line class="g" x1="3" x2="3" y1="-4.855" y2="4.855"/><line class="g" y1="-4" y2="-4" x1="-3.58" x2="3.58"/><line class="g" y1="-3" y2="-3" x1="-3.58" x2="3.58"/><line class="g" y1="-2" y2="-2" x1="-3.58" x2="3.58"/><line class="g" y1="-1" y2="-1" x1="-3.58" x2="3.58"/><line class="g" y1="0" y2="0" x1="-3.58" x2="3.58"/><line class="g" y1="1" y2="1" x1="-3.58" x2="3.58"/><line class="g" y1="2" y2="2" x1="-3.58" x2="3.58"/><line class="g" y1="3" y2="3" x1="-3.58" x2="3.58"/><line class="g" y1="4" y2="4" x1="-3.58" x2="3.58"/><rect class="v" x="-1.9" y="2.95" width="4.2" height="0.6" rx=".05"/><rect class="v" x="-1.2" y="1.15" width="3.5" height="0.6" rx=".05"/><rect class="v" x="-1.3" y="-1.75" width="3.3" height="0.6" rx=".05"/><rect class="v" x="-1.9" y="-3.55" width="3.9" height="0.6" rx=".05"/><rect class="v" x="1.9" y="2.1" width=".5" height=".5" rx=".05"/><rect class="v" x="1.9" y="-0.25" width=".5" height=".5" rx=".05"/><rect class="v" x="-1.2" y="-0.85" width=".5" height=".5" rx=".05"/><rect class="v" x="1.85" y="-2.6" width=".5" height=".5" rx=".05"/><rect class="v" x="-1.85" y="-4.55" width=".5" height=".5" rx=".05"/><rect class="goal" x="-0.3" y="2.05" width=".6" height=".6"/><text x="-0.45" y="2.47" text-anchor="end">Goal</text></svg></figure>
+  <p class="bar"><b>Run replay coming</b> <span>The car&rsquo;s recorded path will be drawn on the map, in step with the video. The frames here are stills from the robot&rsquo;s view.</span></p>
  </div>
- <p class="intro" style="font-size:16px">All three are frames from the robot&rsquo;s own view.</p>
 </div></section>
-<section class="band" id="maze"><div class="wrap">
+<section class="band" id="maze"><div class="wrap ease">
  <div class="title"><h2>Virtual maze</h2><span class="st today">Working today</span></div>
- <div class="side" style="margin-top:24px"><div class="facts one">
-  <div><h3>What happens</h3><p>The same room becomes a course of low walls for the car to drive between.</p></div>
-  <div><h3>What it shows</h3><p>Moving to a new place means changing the virtual world. The room itself stays as it is.</p></div>
+ <div class="side" style="margin-top:28px"><div class="facts one" style="margin:0">
+  <div><h3>What happens</h3><p>The same room becomes a course of low walls. The car passes behind a virtual wall and comes out the other side.</p></div>
+  <div><h3>What it shows</h3><p>The two worlds are joined: a wall that isn&rsquo;t there can hide a car that is.</p></div>
  </div>
- <figure class=""><img src="assets/maze-outside.jpg" width="1370" height="452" loading="lazy" alt="A small real car driving between long, low virtual walls on rough virtual ground, seen from above and behind."><figcaption>Seen from outside, with the virtual maze drawn in. The car is real.</figcaption></figure>
+ <figure><div class="pic "><img src="assets/maze-outside.jpg" width="1370" height="452" loading="lazy" alt="The small real car driving between long, low virtual walls on rough virtual ground, seen from above and behind."></div><figcaption>The External Third-Person View (ETPV), with the virtual maze drawn around the real car. A still for now. The video is coming.</figcaption></figure>
  </div>
 </div></section>
-<section class="band tone" id="coming"><div class="wrap">
- <h2>Coming</h2>
- <ul class="plain"><li><h3>Warehouse with people and forklifts</h3><p>People walking and vehicles crossing, which would be unsafe to rehearse with real ones.</p><span class="st plan">Planned</span></li><li><h3>City streets</h3><p>Corners, crossings and parked cars.</p><span class="st plan">Planned</span></li><li><h3>Search and rescue training grounds</h3><p>Cluttered, blocked routes where a robot has to find a way through.</p><span class="st plan">Planned</span></li><li><h3>Larger robots</h3><p>The same kinds of world with a bigger machine in them.</p><span class="st plan">Planned</span></li></ul>
+<section class="band tone" id="coming"><div class="wrap ease">
+ <div class="title"><h2>Coming</h2><span class="st plan">Planned</span></div>
+ <div class="side coming" style="margin-top:28px;align-items:stretch">
+  <div style="align-self:center"><h3>Larger robots</h3><p>The same kinds of world with a bigger machine in them.</p><p><b>Next robot. Not running in IMRAI yet.</b></p></div>
+  <div class="slot"><svg style="width:168px;margin:0 auto 8px" viewBox="0 0 112 84" aria-hidden="true"><path class="k-real" d="M22 30h64l8 12v14H16V42zM36 30V18h34v12"/><circle class="k-real" cx="30" cy="62" r="13"/><circle class="k-real" cx="80" cy="62" r="13"/></svg><b>Photo of the ATRV-mini coming</b></div>
+ </div>
+ <ul class="planned c3"><li><svg viewBox="0 0 112 84" aria-hidden="true"><circle class="k-virtual" cx="24" cy="18" r="8"/><path class="k-virtual" d="M24 26v24M24 50l-9 22M24 50l9 22M12 36h24"/><path class="k-virtual" d="M52 34h26v28H52zM78 40h10V12M88 62h18M88 12v50"/><circle class="k-virtual" cx="58" cy="68" r="6"/><circle class="k-virtual" cx="76" cy="68" r="6"/></svg><div><h3>People and forklifts</h3><p>People walking and vehicles crossing, which would be unsafe to rehearse with real ones.</p></div></li><li><svg viewBox="0 0 112 84" aria-hidden="true"><path class="k-virtual" d="M6 74V24h22v50M34 74V10h24v64M78 74V32h26v42M14 34h6M14 46h6M14 58h6M42 22h8M42 34h8M42 46h8M86 44h10M86 56h10"/><path class="k-virtual k-dash" d="M4 78h104"/></svg><div><h3>City streets</h3><p>Corners, crossings and parked cars.</p></div></li><li><svg viewBox="0 0 112 84" aria-hidden="true"><path class="k-virtual" d="M8 74l14-26 20 10-6 16zM40 74l8-38 22 6-4 32zM72 74l4-20 24-4 6 24z"/><path class="k-real k-dash" d="M8 30q26-22 44-12t46 14"/></svg><div><h3>Search and rescue training grounds</h3><p>Cluttered, blocked routes where a robot has to find a way through.</p></div></li></ul>
 </div></section>
 </main>
-<footer><div class="wrap">
+<footer class="night"><div class="wrap">
  <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
- <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
- <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+ <ul><li>Patent pending</li><li><a href="credits.html">Credits</a></li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

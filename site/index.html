@@ -4,70 +4,92 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IMRAI: real robots, virtual worlds</title>
-<meta name="description" content="IMRAI is a platform for training and testing physical AI. A real robot moves through environments that exist only in its view.">
-<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<meta name="description" content="IMRAI is a platform for training and testing physical AI. A real robot moves through a world that exists only in its view.">
+<!-- Keeps search engines away. Remove from every page at launch. -->
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F3F2EE">
+<meta name="theme-color" content="#0B1230">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap">
+<header class="top night"><div class="wrap">
  <a class="name" href="index.html" aria-current="page">IMRAI</a>
  <nav aria-label="Main"><ul><li><a href="platform.html">Platform</a></li><li><a href="demos.html">Demos</a></li><li><a href="research.html">Research</a></li><li><a href="about.html">About</a></li></ul></nav>
 </div></header>
 <main id="main">
-<section class="wrap hero">
+<section class="night"><div class="wrap hero">
  <div>
-  <h1>Real robots.<br>Virtual worlds.</h1>
-  <p class="lede">IMRAI is a platform for training and testing physical AI. A real robot moves through environments that exist only in its view, so the world can change in minutes and a collision breaks nothing.</p>
-  <div class="row"><a class="btn go" href="demos.html" data-until-contact>See the demos</a><a class="btn" href="platform.html" data-until-contact>Explore the platform</a><a class="btn" href="demos.html" data-contact hidden>See the demos</a><a class="btn go" data-contact data-mail="link" href="about.html" hidden>Get in touch</a></div>
+  <h1><span class="a">Real robots.</span> <span class="b">Virtual worlds.</span></h1>
+  <p class="lede">IMRAI is a platform for training and testing physical AI. A real robot moves through a world that exists only in its view, so the world can change while the room stays the same, and hitting a virtual wall breaks nothing.</p>
+  <div class="row"><a class="btn go" href="demos.html">See the demos</a><a class="btn" href="platform.html" data-until-contact>Explore the platform</a><a class="btn" data-contact data-mail="link" href="about.html" hidden>Get in touch</a></div>
  </div>
- <figure class="r43"><img src="assets/warehouse-box.jpg" width="628" height="471" alt="The robot&rsquo;s view, close to the floor: a cardboard box ahead, tall racks of boxes behind it and a green goal in the distance."><figcaption>What the robot sees in one of its worlds. The racks, boxes, walls and floor are all virtual.</figcaption></figure>
-</section>
-<section class="band"><div class="wrap">
- <h2>Why this matters</h2>
+ <figure><div class="loop"><img src="assets/warehouse-box.jpg" width="628" height="471" class="on" alt="The robot&rsquo;s view, close to the floor: a cardboard box ahead, tall racks of boxes behind it and a green goal in the distance."><img src="assets/warehouse-wide.jpg" width="624" height="468" alt="The robot&rsquo;s view past the end of a rack towards two more racks and a long dark wall."><img src="assets/warehouse-aisle.jpg" width="640" height="480" alt="The robot&rsquo;s view between two racks towards a dark corrugated wall."><img src="assets/warehouse-goal.jpg" width="640" height="480" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack of boxes."><span class="sign">What the robot sees</span><button type="button" class="pause">Pause</button></div><figcaption>Frames from the robot&rsquo;s own view. The car is real. The racks, boxes, walls and floor are not.</figcaption></figure>
+</div></section>
+
+<section class="band night" id="how"><div class="wrap">
+ <h2>How it works</h2>
+ <div class="row" style="margin-top:14px;gap:8px 28px"><span class="is real">Orange is real</span><span class="is virtual">Blue is virtual</span></div>
+ <div class="stage">
+  <div class="main"><canvas id="how-main" width="1200" height="800" role="img" aria-label="Animated drawing of the lab seen from a corner above, following the six steps."></canvas><p class="toast"></p></div>
+  <div class="says"><div><h3>An empty room, a real car.</h3><p>A small car on the lab floor, with nothing around it.</p></div><div><h3>We know where the robot is.</h3><p>Twenty OptiTrack cameras on the ceiling follow the reflective balls on the car.</p></div><div><h3>We build a world around it.</h3><p>Racks and boxes, scaled to fit the room. They exist only in software.</p></div><div><h3>The robot sees it. So do we.</h3><p>The headset on the car shows the robot&rsquo;s view. A second view shows it from outside.</p></div><div><h3>The car drives for real.</h3><p>A person steers. When the car touches a virtual rack, the collision is logged and nothing breaks.</p></div><div><h3>New world, same room.</h3><p>The virtual world changes. The room stays as it is.</p></div></div>
+  <div class="windows">
+   <figure><canvas id="how-rfpv" width="640" height="360" role="img" aria-label="The same moment from the robot&rsquo;s own view."></canvas><span class="sign">RFPV<small>, the robot&rsquo;s view</small></span></figure>
+   <figure><canvas id="how-etpv" width="640" height="360" role="img" aria-label="The same moment seen from outside."></canvas><span class="sign">ETPV<small>, from outside</small></span></figure>
+  </div>
+ </div>
+ <div class="steps"><ol><li><button type="button">Empty room</button></li><li><button type="button">Tracking</button></li><li><button type="button">Virtual world</button></li><li><button type="button">Two views</button></li><li><button type="button">Drive</button></li><li><button type="button">New world</button></li></ol><button type="button" class="pause">Pause</button></div>
+</div></section>
+
+<section class="band"><div class="wrap ease">
+ <h2>Two views of one world</h2>
+ <div class="two">
+  <div><div class="loop"><img src="assets/warehouse-box-close.jpg" width="640" height="480" loading="lazy" class="on" alt="The robot&rsquo;s view of a cardboard box straight ahead on the floor, racks behind it."><img src="assets/warehouse-aisle.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view between two racks towards a dark corrugated wall."><img src="assets/warehouse-rack-close.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view with a rack upright and a large cardboard box filling the frame."><span class="sign">RFPV</span><button type="button" class="pause">Pause</button></div><h3>Robot First-Person View</h3><p>What the robot sees. Here it is in the virtual warehouse.</p></div>
+  <div><div class="loop"><img src="assets/maze-room.jpg" width="1350" height="1076" loading="lazy" class="on" alt="The lab from above: a ceiling frame with tracking cameras, a small real car on the floor, and long low virtual walls drawn around it."><img src="assets/maze-car.jpg" width="595" height="446" loading="lazy" alt="The small real car between low virtual walls, seen from outside."><span class="sign">ETPV</span><button type="button" class="pause">Pause</button></div><h3>External Third-Person View</h3><p>What people see from outside: the real car, with the virtual world drawn around it. Here it is in the virtual maze.</p></div>
+ </div>
+ <p class="intro">Stills for now. Video of both views is coming.</p>
+</div></section>
+
+<section class="band tone"><div class="wrap side ease">
+ <div><h2>The trailer</h2><p>A short film of real robots in virtual worlds. We&rsquo;re making it now.</p></div>
+ <div class="poster"><canvas data-still="outside" data-at="0.62" width="960" height="540" role="img" aria-label="Drawing of the car driving between virtual racks, holding the place of the trailer."></canvas><span class="sign">Trailer coming soon</span></div>
+</div></section>
+
+<section class="band"><div class="wrap ease">
+ <h2>Why it matters</h2>
  <div class="three">
-  <div><h3>Robots are moving into shared spaces</h3><p>More of them now work in places shared with people, where a wrong move matters.</p></div>
-  <div><h3>Testing them there is slow and risky</h3><p>Every new layout has to be built, and every mistake can break something or hurt someone.</p></div>
-  <div><h3>Simulation leaves things out</h3><p>It is fast and safe, but a simulated robot is still a model. Things that matter on a real machine, such as how its load is spread, can be missing.</p></div>
+  <div><button type="button" class="mini" aria-label="Drawing: a robot stops for a person crossing its path. Press to play again."><svg viewBox="0 0 420 240" aria-hidden="true"><path class="l-soft" d="M0 34h170M290 34h130M0 206h170M290 206h130M170 34V0M290 34V0M170 206v34M290 206v34"/>
+<g class="go1"><g transform="translate(128 120) scale(1.35)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/></g></g><g class="walk"><ellipse cx="236" cy="122" rx="30" ry="14" fill="#D96C0B"/><circle cx="236" cy="120" r="13" fill="#FFB066"/></g>
+<g class="halt"><path d="M178 88v64" stroke="#fff" stroke-width="4"/><text x="178" y="76" text-anchor="middle">Stop</text></g></svg></button><h3>Robots are moving into shared spaces</h3><p>More of them now work in places shared with people, where a wrong move matters.</p></div>
+  <div><button type="button" class="mini" aria-label="Drawing: a car runs into a stack of real boxes and they fall. Press to play again."><svg viewBox="0 0 420 240" aria-hidden="true"><path class="l-soft" d="M0 201h420"/><g class="f3" style="transform-box:fill-box;transform-origin:center"><rect x="198" y="150" width="50" height="50" rx="2" fill="#7A3D08" stroke="#FF8A1F" stroke-width="3"/><path d="M223 150v18" stroke="#FF8A1F" stroke-width="3"/></g><g class="f2" style="transform-box:fill-box;transform-origin:center"><rect x="262" y="150" width="50" height="50" rx="2" fill="#7A3D08" stroke="#FF8A1F" stroke-width="3"/><path d="M287 150v18" stroke="#FF8A1F" stroke-width="3"/></g><g class="f1" style="transform-box:fill-box;transform-origin:center"><rect x="330" y="150" width="50" height="50" rx="2" fill="#7A3D08" stroke="#FF8A1F" stroke-width="3"/><path d="M355 150v18" stroke="#FF8A1F" stroke-width="3"/></g><g class="ram"><g transform="translate(124 0)"><rect x="-46" y="158" width="92" height="20" rx="4" fill="#FF8A1F"/><rect x="-34" y="140" width="42" height="18" rx="3" fill="#D96C0B"/><rect x="24" y="136" width="16" height="22" rx="3" fill="#8E9BD0"/><circle cx="-26" cy="184" r="16" fill="#4A3A30" stroke="#FF8A1F" stroke-width="4"/><circle cx="26" cy="184" r="16" fill="#4A3A30" stroke="#FF8A1F" stroke-width="4"/></g></g></svg></button><h3>Testing them there is slow and risky</h3><p>Every new layout has to be built, and every mistake can break something or hurt someone.</p></div>
+  <div><button type="button" class="mini" aria-label="Drawing: the same commands take a car along two different paths. Press to play again."><svg viewBox="0 0 420 240" aria-hidden="true"><path class="l-real draw" pathLength="1" d="M70 122C150 120 220 90 300 52"/><path class="l-real draw d2" pathLength="1" d="M70 122C150 124 220 150 300 190" stroke-opacity=".75"/>
+<g transform="translate(48 122) scale(1)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/><rect x="-22" y="-8" width="24" height="16" rx="2" fill="#fff"/></g><g class="late"><path d="M314 54h16M322 54v132M314 186h16" fill="none" stroke="#fff" stroke-width="3"/><text x="334" y="117">28 to</text><text x="334" y="141">68 cm</text></g></svg></button><h3>Simulation leaves things out</h3><p>In our test, a different load moved a real car&rsquo;s path by 28 to 68 cm on the same commands. A standard simulator showed no change.</p></div>
  </div>
  <a class="more" href="research.html">Read the evidence</a>
 </div></section>
-<section class="band tone"><div class="wrap">
- <h2>What the platform does</h2>
- <p class="intro">Some of it works today. Some of it is being built. Each part is labelled so you can tell which.</p>
- <div class="three board"><div><span class="st today">Working today</span><ul><li><a href="platform.html#real-robot">Real robot, virtual world</a></li><li><a href="platform.html#safe-failure">Safe failure</a></li><li><a href="platform.html#self-recording">Self-recording runs</a></li></ul></div><div><span class="st dev">In development</span><ul><li><a href="platform.html#environments">Rapid environments</a></li><li><a href="platform.html#policies">Training and comparing policies</a></li></ul></div><div><span class="st plan">Planned</span><ul><li><a href="platform.html#annotation">Data annotation</a></li><li><a href="platform.html#sensors">More sensors</a></li><li><a href="platform.html#moving">Moving people and machines</a></li><li><a href="platform.html#conditions">Changing conditions</a></li></ul></div></div>
- <a class="more" href="platform.html">See the whole platform</a>
-</div></section>
-<section class="band"><div class="wrap side">
- <div><h2>Featured demo: a virtual warehouse</h2><span class="st today">Working today</span>
-  <p>Racks, boxes and a goal, in a room where none of them exist. A real car drives through it with a person steering, and every collision is logged.</p>
-  <p>It is the first of many. The same room has also been a maze.</p>
-  <a class="more" href="demos.html">See the demos</a></div>
- <div class="pics">
-  <figure class="r43"><img src="assets/warehouse-wide.jpg" width="624" height="468" loading="lazy" alt="The robot&rsquo;s view past the end of a rack towards two more racks and a long dark wall."><figcaption>Leaving one aisle, with more racks ahead.</figcaption></figure>
-  <figure class="r43"><img src="assets/warehouse-aisle.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view between two racks towards a dark corrugated wall."><figcaption>Between two racks.</figcaption></figure>
+
+<section class="band tone"><div class="wrap ease">
+ <div class="title"><h2>Featured demo: a virtual warehouse</h2><span class="st today">Working today</span></div>
+ <p class="intro">Racks, boxes and a goal, in a room where none of them exist. A person steers a real car through it, and every collision is logged.</p>
+ <div class="replayer">
+  <figure><div class="loop"><img src="assets/warehouse-wide.jpg" width="624" height="468" loading="lazy" class="on" alt="The robot&rsquo;s view past the end of a rack towards two more racks and a long dark wall."><img src="assets/warehouse-aisle.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view between two racks towards a dark corrugated wall."><img src="assets/warehouse-box-close.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a cardboard box straight ahead on the floor, racks behind it."><img src="assets/warehouse-goal.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack of boxes."><span class="sign">The robot&rsquo;s view (RFPV)</span><button type="button" class="pause">Pause</button></div></figure>
+  <figure class="m"><svg class="map" viewBox="-3.58 -4.855 7.16 9.71" role="img" aria-label="The virtual warehouse from above: four racks, five boxes and a green goal in the arena."><line class="g" x1="-3" x2="-3" y1="-4.855" y2="4.855"/><line class="g" x1="-2" x2="-2" y1="-4.855" y2="4.855"/><line class="g" x1="-1" x2="-1" y1="-4.855" y2="4.855"/><line class="g" x1="0" x2="0" y1="-4.855" y2="4.855"/><line class="g" x1="1" x2="1" y1="-4.855" y2="4.855"/><line class="g" x1="2" x2="2" y1="-4.855" y2="4.855"/><line class="g" x1="3" x2="3" y1="-4.855" y2="4.855"/><line class="g" y1="-4" y2="-4" x1="-3.58" x2="3.58"/><line class="g" y1="-3" y2="-3" x1="-3.58" x2="3.58"/><line class="g" y1="-2" y2="-2" x1="-3.58" x2="3.58"/><line class="g" y1="-1" y2="-1" x1="-3.58" x2="3.58"/><line class="g" y1="0" y2="0" x1="-3.58" x2="3.58"/><line class="g" y1="1" y2="1" x1="-3.58" x2="3.58"/><line class="g" y1="2" y2="2" x1="-3.58" x2="3.58"/><line class="g" y1="3" y2="3" x1="-3.58" x2="3.58"/><line class="g" y1="4" y2="4" x1="-3.58" x2="3.58"/><rect class="v" x="-1.9" y="2.95" width="4.2" height="0.6" rx=".05"/><rect class="v" x="-1.2" y="1.15" width="3.5" height="0.6" rx=".05"/><rect class="v" x="-1.3" y="-1.75" width="3.3" height="0.6" rx=".05"/><rect class="v" x="-1.9" y="-3.55" width="3.9" height="0.6" rx=".05"/><rect class="v" x="1.9" y="2.1" width=".5" height=".5" rx=".05"/><rect class="v" x="1.9" y="-0.25" width=".5" height=".5" rx=".05"/><rect class="v" x="-1.2" y="-0.85" width=".5" height=".5" rx=".05"/><rect class="v" x="1.85" y="-2.6" width=".5" height=".5" rx=".05"/><rect class="v" x="-1.85" y="-4.55" width=".5" height=".5" rx=".05"/><rect class="goal" x="-0.3" y="2.05" width=".6" height=".6"/><text x="-0.45" y="2.47" text-anchor="end">Goal</text></svg></figure>
+  <p class="bar"><b>Run replay coming</b> <span>The car&rsquo;s recorded path will be drawn on the map, in step with the video. The frames here are stills from the robot&rsquo;s view.</span></p>
  </div>
+ <a class="more" href="demos.html">See the demos</a>
 </div></section>
-<section class="band tone"><div class="wrap side">
- <h2>The question we&rsquo;re working on</h2>
- <div><p class="lede" style="margin-top:0">How does training a robot in IMRAI compare with training it in simulation, once both are tested in the real world?</p>
- <a class="more" href="research.html">Why we think it&rsquo;s worth asking</a></div>
-</div></section>
-<section class="band" data-contact hidden><div class="wrap">
- <h2>Working on robots, or on the models that drive them?</h2>
- <p class="intro">We&rsquo;d like to hear what you need to test.</p>
- <div class="row" style="margin-top:28px"><a class="btn go" data-contact data-mail="link" href="about.html" hidden>Get in touch</a></div>
+
+<section class="band"><div class="wrap end">
+ <h2>One room. Many worlds.</h2>
+ <div class="row"><a class="btn go" href="platform.html">Explore the platform</a><a class="btn" href="research.html">Read the research</a><a class="btn" data-contact data-mail="link" href="about.html" hidden>Get in touch</a></div>
 </div></section>
 </main>
-<footer><div class="wrap">
+<footer class="night"><div class="wrap">
  <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
- <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
- <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+ <ul><li>Patent pending</li><li><a href="credits.html">Credits</a></li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/scene.js" defer></script><script src="assets/site.js" defer></script>
 </body>
 </html>

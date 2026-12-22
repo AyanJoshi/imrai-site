@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Platform | IMRAI</title>
 <meta name="description" content="What IMRAI does today, what is in development and what is planned.">
-<!-- Keeps search engines away. Remove from all five pages at launch. -->
+<!-- Keeps search engines away. Remove from every page at launch. -->
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F3F2EE">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,43 +20,59 @@
  <nav aria-label="Main"><ul><li><a href="platform.html" aria-current="page">Platform</a></li><li><a href="demos.html">Demos</a></li><li><a href="research.html">Research</a></li><li><a href="about.html">About</a></li></ul></nav>
 </div></header>
 <main id="main">
-<div class="wrap head">
- <h1>The platform</h1>
- <p class="lede">The robot is real. The world around it is virtual, and can be changed in minutes. One room can stand in for many places.</p>
+<div class="wrap head side">
+ <div><h1>The platform</h1>
+  <p class="lede">Make a world, drive a real robot through it, learn from the run, then change the world and go again. This is the full cycle we&rsquo;re building towards. The middle of it works today.</p>
+  <dl class="key">
+   <div><dt><span class="st today">Working today</span></dt><dd>Used in our lab now, with our own small car.</dd></div>
+   <div><dt><span class="st dev">In development</span></dt><dd>Being built. Not ready to rely on.</dd></div>
+   <div><dt><span class="st plan">Planned</span></dt><dd>Not part of the platform yet.</dd></div>
+  </dl></div>
+ <div id="cycle"><svg viewBox="0 0 400 400" aria-hidden="true"><circle class="ring" cx="200" cy="200" r="150"/><circle class="done" cx="200" cy="200" r="150" transform="rotate(-90 200 200)" stroke-dasharray="0 943"/><circle class="dot" cx="200" cy="50" r="9"/></svg><button type="button" class="stop" style="left:50.00%;top:12.50%" aria-label="1. Make a world"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="k" stroke="#7DA2FF" d="M22 26h20v48H22zM58 26h20v48H58zM22 42h20M22 58h20M58 42h20M58 58h20"/></svg></button><button type="button" class="stop" style="left:85.66%;top:38.41%" aria-label="2. Drive a real robot through it"><svg viewBox="0 0 100 100" aria-hidden="true"><g transform="translate(50 52) scale(.95)"><path d="M-25-20h12v7h-12zM10-20h12v7H10zM-25 13h12v7h-12zM10 13h12v7H10z" fill="#4A3A30"/><rect x="-32" y="-13" width="64" height="26" rx="4" fill="#FF8A1F"/><rect x="14" y="-10" width="12" height="20" rx="2" fill="#0B1230"/></g></svg></button><button type="button" class="stop" style="left:72.04%;top:80.34%" aria-label="3. Record the run"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="k" stroke="#FF8A1F" d="M18 70c14-30 24-6 34-22s14-20 30-22"/><circle cx="52" cy="48" r="7" fill="#FF5C6C"/><path fill="#22C97A" d="M74 18h14v14H74z"/></svg></button><button type="button" class="stop" style="left:27.96%;top:80.34%" aria-label="4. Train and compare"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="k" stroke="#fff" d="M22 78h58"/><path fill="#8E9BD0" d="M28 50h14v26H28zM56 30h14v46H56z"/></svg></button><button type="button" class="stop" style="left:14.34%;top:38.41%" aria-label="5. Change one thing"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="k" stroke="#7DA2FF" d="M20 24h22v22H20zM58 54h22v22H58z"/><path class="k" stroke="#fff" d="M54 32c16 0 18 6 18 14M66 40l6 7 7-7M46 68c-14 0-16-6-16-13M36 61l-6-7-7 7"/></svg></button>
+ <div class="mid"><div><h3>Make a world</h3><p>Lay out a place the robot should be able to handle.</p><span class="st dev">In development</span></div><div><h3>Drive a real robot through it</h3><p>The robot moves for real. Only its view is virtual.</p><span class="st today">Working today</span></div><div><h3>Record the run</h3><p>Where it went, what it saw and what it hit.</p><span class="st today">Working today</span></div><div><h3>Train and compare</h3><p>Improve the model on those runs, then test versions on the same course.</p><span class="st dev">In development</span></div><div><h3>Change one thing</h3><p>A different floor, light or layout shows what the robot depends on.</p><span class="st plan">Planned</span></div></div><button type="button" class="pause">Pause</button></div>
 </div>
-<section class="band tone"><div class="wrap">
- <h2>How it&rsquo;s meant to be used</h2>
- <p class="intro">The full cycle we&rsquo;re building towards. The middle of it works today.</p>
- <ol class="loop"><li><h3>Make a world</h3><p>Lay out a place the robot should be able to handle.</p><span class="st dev">In development</span></li><li><h3>Drive a real robot through it</h3><p>The robot moves for real. Only its view is virtual.</p><span class="st today">Working today</span></li><li><h3>Record the run</h3><p>Where it went, what it saw and what it hit.</p><span class="st today">Working today</span></li><li><h3>Train and compare</h3><p>Improve the model on those runs, then test versions on the same course.</p><span class="st dev">In development</span></li><li><h3>Change one thing, run it again</h3><p>A different floor, light or layout shows what the robot depends on.</p><span class="st plan">Planned</span></li></ol>
+<section class="band cap" id="real-robot"><div class="wrap side ease">
+ <div><h2>Real robot, virtual world</h2><p>The robot&rsquo;s own motors, wheels and computer are used. Only what it sees is virtual.</p><span class="st today">Working today</span></div>
+ <div><figure><div class="pic r43"><img src="assets/maze-car.jpg" width="595" height="446" loading="lazy" alt="The small real car driving between long, low virtual walls on rough virtual ground, seen from outside."></div><figcaption>Seen from outside. The car is real. The walls and the rough ground are not.</figcaption></figure></div>
 </div></section>
-<section class="band"><div class="wrap">
- <h2>Capabilities</h2>
- <dl class="key">
-  <div><dt><span class="st today">Working today</span></dt><dd>Used in our lab now, with our own small car.</dd></div>
-  <div><dt><span class="st dev">In development</span></dt><dd>Being built. Not ready to rely on.</dd></div>
-  <div><dt><span class="st plan">Planned</span></dt><dd>We intend to build it. It isn&rsquo;t part of the platform yet.</dd></div>
- </dl>
-<ul class="now">
-<li id="real-robot"><figure class="r43"><img src="assets/maze-car.jpg" width="595" height="446" loading="lazy" alt="A small four-wheeled car between low virtual walls, seen from outside."><figcaption>Seen from outside, with the virtual world drawn in. The car is real. The walls and the ground are not.</figcaption></figure><h3>Real robot, virtual world</h3><p>The robot&rsquo;s own motors, wheels and computer are used. Only what it sees is virtual.</p><span class="st today">Working today</span></li>
-<li id="safe-failure"><figure class="r43"><img src="assets/warehouse-rack-close.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view with a rack upright and a large cardboard box filling the frame."><figcaption>The robot&rsquo;s view, right up against a virtual rack.</figcaption></figure><h3>Safe failure</h3><p>Collisions with virtual objects are detected and logged. Nothing breaks.</p><span class="st today">Working today</span></li>
-<li id="self-recording"><figure class="r43"><img src="assets/warehouse-goal.jpg" width="640" height="480" loading="lazy" alt="The robot&rsquo;s view of a bright green pad on the floor beside a tall rack of boxes."><figcaption>The robot&rsquo;s view of the goal, a green pad. Reaching it is recorded automatically.</figcaption></figure><h3>Self-recording runs</h3><p>Position and heading are saved with every frame. Collisions and arrival at the goal are marked as they happen.</p><span class="st today">Working today</span></li>
-</ul>
-<ul class="plain">
-<li id="environments"><h3>Rapid environments</h3><p>Build new layouts from a library of parts, then generate variations automatically, so a robot can be tested on many worlds and any one of them can be repeated exactly.</p><span class="st dev">In development</span></li>
-<li id="policies"><h3>Training and comparing policies</h3><p>Fine-tune navigation models on data recorded in IMRAI, then compare versions on the same course.</p><span class="st dev">In development</span></li>
-<li id="annotation"><h3>Data annotation</h3><p>The virtual objects are known, so boxes and outlines for every frame could be produced without labelling by hand.</p><span class="st plan">Planned</span></li>
-<li id="sensors"><h3>More sensors</h3><p>A virtual laser scanner alongside the camera.</p><span class="st plan">Planned</span></li>
-<li id="moving"><h3>Moving people and machines</h3><p>Workers walking and forklifts crossing, in the robot&rsquo;s path.</p><span class="st plan">Planned</span></li>
-<li id="conditions"><h3>Changing conditions</h3><p>Floors, lighting and wireless coverage varied on purpose, to find what a robot can&rsquo;t handle.</p><span class="st plan">Planned</span></li>
-</ul>
- <a class="more" href="demos.html">See it in the demos</a>
+
+<section class="band cap" id="safe-failure"><div class="wrap side flip ease">
+ <div><h2>Safe failure</h2><p>Collisions with virtual objects are detected and logged. The robot doesn&rsquo;t hit anything real, so nothing breaks.</p><span class="st today">Working today</span></div>
+ <div><div class="shot"><canvas data-crash width="960" height="720" role="img" aria-label="Drawing of the car touching a virtual rack. The rack flashes red and the collision is logged."></canvas><p class="toast"></p><button type="button" class="replay">Play again</button></div></div>
+</div></section>
+
+<section class="band cap" id="self-recording"><div class="wrap side ease">
+ <div><h2>Self-recording runs</h2><p>Position and heading are saved with every frame. Collisions and arrival at the goal are marked as they happen.</p><span class="st today">Working today</span></div>
+ <div><figure><button type="button" class="mini" aria-label="Drawing: a run seen from above, with its collision and its goal marked on a timeline. Press to play again."><svg viewBox="0 0 640 480" aria-hidden="true"><g fill="#24429F" stroke="#7DA2FF" stroke-width="4"><rect x="210" y="70" width="190" height="52" rx="4"/><rect x="330" y="230" width="200" height="52" rx="4"/><rect x="120" y="210" width="44" height="44" rx="4"/></g><rect x="545" y="66" width="56" height="56" class="" fill="#22C97A"/>
+<path class="l-real draw" pathLength="1" style="stroke-width:7" d="M56 300C80 226 140 172 205 134C226 122 244 152 292 168S420 190 470 178 562 150 572 96"/>
+<g class="m2"><circle cx="210" cy="131" r="17" fill="none" stroke="#FF5C6C" stroke-width="6"/></g>
+<rect x="56" y="396" width="528" height="10" rx="5" fill="#33427F"/><g class="play"><rect x="56" y="396" width="528" height="10" rx="5" fill="#FF8A1F" fill-opacity="0"/><path d="M578 384h12v34h-12z" fill="#fff"/></g>
+<g class="m2"><path d="M212 383v36" stroke="#FF5C6C" stroke-width="7"/><text x="212" y="370" text-anchor="middle" style="font-size:26px">Collision</text></g><g class="m3"><path d="M556 383v36" stroke="#22C97A" stroke-width="7"/><text x="548" y="370" text-anchor="end" style="font-size:26px">Goal</text></g><text x="56" y="452" style="font-size:26px">One run</text></svg></button><figcaption>A drawing of one run and its timeline, not recorded data.</figcaption></figure></div>
+</div></section>
+
+<section class="band cap" id="environments"><div class="wrap side flip ease">
+ <div><h2>Rapid environments</h2><p>Build new layouts from a library of parts, then generate variations automatically, so a robot can be tested on many worlds and any one of them can be repeated exactly.</p><span class="st dev">In development</span></div>
+ <div><div id="world"><svg class="map" viewBox="0 0 9.71 7.16" role="img" aria-label="A small warehouse map from above: racks and boxes in blue, the car in orange, the goal in green."></svg>
+ <div class="tools"><button type="button" class="btn go new">New world</button><label>World number <input type="number" min="1" max="999" value="42" inputmode="numeric"></label></div>
+ <p class="sr" role="status"></p>
+ <p class="intro">Illustration of a feature in development. Type the same number and the same world comes back.</p></div></div>
+</div></section>
+
+<section class="band cap" id="policies"><div class="wrap side ease">
+ <div><h2>Training and comparing policies</h2><p>Fine-tune navigation models on data recorded in IMRAI, then compare versions on the same course.</p><span class="st dev">In development</span></div>
+ <div><figure><button type="button" class="mini" aria-label="Drawing: two versions take different routes to the goal on the same course. Press to play again."><svg viewBox="0 0 640 460" aria-hidden="true"><g transform="translate(26 0)"><rect x="0" y="40" width="284" height="340" rx="4" fill="#141E48" stroke="#5B6AA8" stroke-width="2"/><g fill="#24429F" stroke="#7DA2FF" stroke-width="4"><rect x="66" y="124" width="140" height="36" rx="3"/><rect x="104" y="232" width="150" height="36" rx="3"/><rect x="34" y="250" width="34" height="34" rx="3"/></g><rect x="122" y="62" width="40" height="40" fill="#22C97A"/><path class="l-real draw" pathLength="1" style="stroke-width:6" d="M142 352C140 316 88 306 84 240S30 190 36 130 90 82 118 82"/><text x="0" y="424" style="font-size:28px">Version 1</text></g><g transform="translate(330 0)"><rect x="0" y="40" width="284" height="340" rx="4" fill="#141E48" stroke="#5B6AA8" stroke-width="2"/><g fill="#24429F" stroke="#7DA2FF" stroke-width="4"><rect x="66" y="124" width="140" height="36" rx="3"/><rect x="104" y="232" width="150" height="36" rx="3"/><rect x="34" y="250" width="34" height="34" rx="3"/></g><rect x="122" y="62" width="40" height="40" fill="#22C97A"/><path class="l-real draw" pathLength="1" style="stroke-width:6" d="M142 352C190 310 262 320 268 250S250 190 240 140 200 84 166 82"/><text x="0" y="424" style="font-size:28px">Version 2</text></g></svg></button><figcaption>Illustration of a feature in development.</figcaption></figure></div>
+</div></section>
+
+<section class="band tone"><div class="wrap ease">
+ <div class="title"><h2>What comes after</h2><span class="st plan">Planned</span></div>
+ <ul class="planned"><li id="annotation"><svg viewBox="0 0 112 84" aria-hidden="true"><path class="k-virtual" d="M38 34l20-9 20 9v24l-20 9-20-9zM38 34l20 9 20-9M58 43v24"/><path class="k-virtual k-dash" d="M24 14h68v60H24z"/><path class="k-virtual" d="M24 14h24"/></svg><div><h3>Data annotation</h3><p>The virtual objects are known, so boxes and outlines for every frame could be produced without labeling by hand.</p></div></li><li id="sensors"><svg viewBox="0 0 112 84" aria-hidden="true"><path class="k-real" d="M10 50h30v14H10z"/><circle class="k-real" cx="17" cy="68" r="5"/><circle class="k-real" cx="33" cy="68" r="5"/><path class="k-virtual" d="M44 46L96 10M44 48l58-18M44 50l60 0M44 52l58 18M44 54l52 26"/></svg><div><h3>More sensors</h3><p>A virtual laser scanner alongside the camera.</p></div></li><li id="moving"><svg viewBox="0 0 112 84" aria-hidden="true"><circle class="k-virtual" cx="24" cy="18" r="8"/><path class="k-virtual" d="M24 26v24M24 50l-9 22M24 50l9 22M12 36h24"/><path class="k-virtual" d="M52 34h26v28H52zM78 40h10V12M88 62h18M88 12v50"/><circle class="k-virtual" cx="58" cy="68" r="6"/><circle class="k-virtual" cx="76" cy="68" r="6"/></svg><div><h3>Moving people and machines</h3><p>Workers walking and forklifts crossing, in the robot&rsquo;s path.</p></div></li><li id="conditions"><svg viewBox="0 0 112 84" aria-hidden="true"><circle class="k-virtual" cx="34" cy="38" r="13"/><path class="k-virtual" d="M34 12v6M34 58v6M8 38h6M54 38h6M16 20l4 4M52 20l-4 4M16 56l4-4M52 56l-4-4"/><path class="k-virtual" d="M70 38q14-14 28 0M76 48q8-8 16 0M84 58v1"/></svg><div><h3>Changing conditions</h3><p>Floors, lighting and wireless coverage varied on purpose, to find what a robot can&rsquo;t handle.</p></div></li></ul>
+ <a class="more" href="demos.html">See today&rsquo;s demos</a>
 </div></section>
 </main>
-<footer><div class="wrap">
+<footer class="night"><div class="wrap">
  <div><p class="name">IMRAI</p><p>Inverse Mixed Reality for Autonomous Interaction</p></div>
- <p>3D models in the pictures: &ldquo;Warehouse Shelving Unit&rdquo; by jimbogies and &ldquo;Cardboard-box&rdquo; by Daniyal Malik, both from Sketchfab under Creative Commons Attribution.</p>
- <ul><li>Patent pending</li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
+ <ul><li>Patent pending</li><li><a href="credits.html">Credits</a></li><li data-contact hidden><a data-mail="link" href="about.html">Get in touch</a></li><li>2026</li></ul>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/scene.js" defer></script><script src="assets/world.js" defer></script><script src="assets/site.js" defer></script>
 </body>
 </html>

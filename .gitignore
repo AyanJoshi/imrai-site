@@ -10,9 +10,13 @@
 !site/*.html
 !site/assets/
 !site/assets/*.jpg
+!site/assets/*.webp
 !site/assets/*.mp4
+!site/assets/*.json
 !site/assets/icon.svg
 !site/assets/style.css
 !site/assets/site.js
+!site/assets/scene.js
+!site/assets/world.js
 !site/assets/fonts/
 !site/assets/fonts/**
